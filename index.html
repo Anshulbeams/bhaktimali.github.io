@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💙</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    button {
+      background: #ff4b5c;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Hey 👋</h2>
+    <p>I made this just for you 💖</p>
+    <button onclick="next()">Open</button>
+  </div>
+
+  <script>
+    function next() {
+      document.querySelector('.card').innerHTML = `
+        <h2>So… 😳</h2>
+        <p>Will you go out with me?</p>
+        <button onclick="alert('YAYYY ❤️🔥')">YES</button>
+      `;
+    }
+  </script>
+</body>
+</html>
+
